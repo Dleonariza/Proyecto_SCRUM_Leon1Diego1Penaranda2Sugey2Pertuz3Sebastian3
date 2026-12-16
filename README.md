@@ -62,3 +62,20 @@ python main.py
 Los datos se guardan automáticamente en `datos.json` (se crea al primer uso).
 
 ## 4. Visión y funcionalidades
+
+### Visión del proyecto
+
+**Para** el taller MotoRápido de Don Hernán, **que** hoy controla las motos en un cuaderno donde las hojas se pierden, los clientes llaman todo el día y no se sabe quién tiene cada moto, **el sistema MotoRápido** es un programa de consola en Python **que** permite registrar clientes, motos y órdenes de servicio, consultar el estado de una moto por su placa, controlar el trabajo de cada mecánico y conocer lo facturado. **A diferencia del cuaderno**, guarda toda la información en un archivo, funciona sin internet y tiene permisos según quién lo usa.
+
+### Objetivos
+
+1. Reemplazar el cuaderno por un registro digital que no se pierda al cerrar el programa.
+2. Saber en todo momento en qué estado está cada moto y qué mecánico la tiene.
+3. Responder rápido «¿ya está mi moto?» buscando por placa.
+4. Calcular el total a cobrar de cada orden (mano de obra + repuestos).
+5. Conocer el cierre del día y las motos atrasadas.
+6. Proteger la información según el rol (recepción, mecánico, dueño).
+
+### Alcance
+
+No incluye interfaz gráfica, bases de datos, frameworks, lenguajes distintos a Python ni escalamiento de SCRUM. Solo se construye el Sprint 1; el Sprint 2 queda planificado.
