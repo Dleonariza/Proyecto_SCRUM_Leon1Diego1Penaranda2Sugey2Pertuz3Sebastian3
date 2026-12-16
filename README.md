@@ -258,7 +258,31 @@ Criterios de aceptación:
 ## 6. Sprint 1
 
 ### Sprint Planning
-[pendiente]
+**Fecha:** 15-dic-2026, 9:30 p. m. · **Facilita:** Diego León (SM) · **Participan:** Sugey Peñaranda (PO), Diego León (SM), Sebastián Pertuz (Dev)
+
+**Objetivo del Sprint:** Que Laura pueda dejar el cuaderno: registrar un cliente con su moto, abrir una orden asignada a un mecánico, cambiar el estado y consultar por placa en qué va la moto, guardando todo en un archivo JSON, sin internet y con mensajes claros.
+
+**Duración:** del 15-dic-2026 al 16-dic-2026.
+
+**Capacidad:** unas 5 horas de desarrollo de Sebastián, más unas 3,75 horas de pruebas, tablero y documentación de Sugey y Diego.
+
+**Historias comprometidas (18 puntos):**
+
+| ID | Historia | Épica | Prioridad | Puntos |
+|---|---|---|---|---|
+| HU-01 | Registrar cliente | E1 | Alta | 2 |
+| HU-02 | Registrar moto con placa válida | E1 | Alta | 5 |
+| HU-03 | Abrir orden de servicio y asignar mecánico | E2 | Alta | 5 |
+| HU-04 | Consultar estado por placa | E3 | Alta | 3 |
+| HU-05 | Cambiar estado de una orden | E2 | Alta | 3 |
+
+**Justificación:** Don Hernán pidió primero registrar al cliente con su moto, abrir la orden y buscar por placa. Repuestos, total, historial, reportes y permisos pueden esperar, así que quedan en el backlog para los siguientes sprints.
+
+**Acuerdos:**
+- Una historia pasa a «Hecho» solo si cumple la Definición de Hecho y la PO la acepta en la Review.
+- Sebastián hace un commit por historia; Sugey y Diego suben sus propios archivos.
+- Los Daily Standups se hacen por WhatsApp: qué hice, qué haré y qué me bloquea.
+- Si a mitad del sprint HU-05 no alcanza, se informa en el Daily y se pasa al Sprint 2.
 
 ### Sprint Backlog
 [pendiente]
