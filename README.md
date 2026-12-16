@@ -349,7 +349,24 @@ Las tareas están como checklist dentro de cada tarjeta del tablero.
 **Solicitud de cambio (al terminar la demo):** «Muchachos, se me olvidaba: cuando una moto quede lista, quiero ver el número de celular del cliente en pantalla para llamarlo de una vez.» La PO la anota para el refinamiento como HU-12.
 
 ### Retrospectiva
-[pendiente]
+**Fecha:** 16-dic-2026, (17:00) · **Facilita:** Diego León (SM) · **Participan:** Sugey Peñaranda (PO), Diego León (SM), Sebastián Pertuz (Dev) · **Técnica:** Continuar / Comenzar / Dejar de hacer
+
+| Continuar | Comenzar | Dejar de hacer |
+|---|---|---|
+| Hacer los Daily por Meet, con lo que hice, lo que haré y los impedimentos. | Probar cada historia contra sus criterios antes de moverla en el tablero. | Mover tarjetas a «Hecho» antes de que la PO las acepte en la Review. |
+| Un commit por historia, cada uno desde su propia cuenta. | Acordar los nombres de archivos y carpetas antes de programar. | Dejar el README y la documentación para el final. |
+| Usar el checklist de tareas de Trello con responsable y horas. | Revisar los criterios de aceptación con el Dev en el Planning. | Compartir enlaces de invitación del tablero en lugar del enlace público. |
+
+**Lo que salió bien:** se terminaron las 5 historias comprometidas y las pruebas pasan. Los datos se guardan en `datos.json` y no se pierden al cerrar el programa.
+
+**Lo que salió mal:** el sprint arrancó un día tarde, los imports no coincidían con la carpeta `Modules/`, dos criterios no coincidían con el código y las tarjetas se movieron a «Hecho» antes de la Review.
+
+**Acciones de mejora concretas:**
+| Acción | Responsable | Para cuándo | Cómo sabemos que se cumplió |
+|---|---|---|---|
+| Ninguna tarjeta pasa a «Hecho» sin la aceptación de la PO en la Review. | Diego (SM) | Sprint 2 | En la captura del tablero antes de la Review no hay historias del sprint en «Hecho». |
+| Definir la estructura de carpetas y los nombres de módulos en el Planning. | Sebastián (Dev) | Planning del Sprint 2 | La estructura queda escrita en el README antes del primer commit de código. |
+| Revisar los criterios de cada historia con el Dev antes de comprometerla. | Sugey (PO) | Planning del Sprint 2 | Cero diferencias entre criterios y código en la Review del Sprint 2. |
 
 ### Métricas
 [pendiente]
