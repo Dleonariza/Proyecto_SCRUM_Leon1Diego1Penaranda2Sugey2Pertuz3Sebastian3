@@ -13,7 +13,7 @@ Sistema de consola en Python para gestionar las órdenes de servicio del taller 
 ## 2. Enlaces
 
 - **Video de sustentación (YouTube):** [YouTube]()
-- **Tablero Kanban (Trello):** [Trello](https://trello.com/invite/b/6b21ca3698229e6c72870028/ATTI50340eb577e87c3490e764caba2d208863E4BB2F/motorapido-sprint-1)
+- **Tablero Kanban (Trello):** [Trello](https://trello.com/b/pCYAy2xh/motor%C3%A1pido-sprint-1)
 
 - ### Estructura del tablero
 
@@ -55,7 +55,7 @@ Requisitos: Python 3.10 o superior. No necesita internet ni librerías externas.
 
 ```
 git clone https://github.com/Dleonariza/Proyecto_SCRUM_Leon1Diego1Penaranda2Sugey2Pertuz3Sebastian3.git
-cd Leon1Diego1Penaranda2Sugey2Pertuz3Sebastian3
+cd Proyecto_SCRUM_Leon1Diego1Penaranda2Sugey2Pertuz3Sebastian3
 python main.py
 ```
 
