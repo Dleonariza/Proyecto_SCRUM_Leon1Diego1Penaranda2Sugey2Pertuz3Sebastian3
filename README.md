@@ -285,7 +285,27 @@ Criterios de aceptación:
 - Si a mitad del sprint HU-05 no alcanza, se informa en el Daily y se pasa al Sprint 2.
 
 ### Sprint Backlog
-[pendiente]
+
+| Historia | Tarea | Responsable | Horas |
+|---|---|---|---|
+| Base | Estructura del proyecto y `main.py` con el menú | Sebastián | 0,5 |
+| Base | `Modules/almacenamiento.py`: cargar y guardar `datos.json` | Sebastián | 0,75 |
+| Base | `datos.json` inicial con los 3 mecánicos | Sugey | 0,25 |
+| HU-01 | Registrar cliente y validar cédula y celular | Sebastián | 0,5 |
+| HU-01 | Pruebas de cédula y celular | Sugey | 0,25 |
+| HU-02 | `Modules/validaciones.py`: validar placa ABC12D | Sebastián | 0,25 |
+| HU-02 | `tests/test_validaciones.py` con placas válidas e inválidas | Sugey | 0,5 |
+| HU-02 | Registrar moto, evitar placas repetidas y vincularla al cliente | Sebastián | 0,75 |
+| HU-03 | Abrir orden: elegir mecánico, estado Recibida y fecha | Sebastián | 0,75 |
+| HU-04 | Consultar por placa y mostrar el estado | Sebastián | 0,5 |
+| HU-05 | Cambiar estado en orden, con fecha y hora | Sebastián | 0,75 |
+| Todas | `PLAN_DE_PRUEBAS.md` con casos de cada criterio | Diego | 0,75 |
+| Todas | Probar a mano cada historia y reportar defectos | Diego | 0,5 |
+| Todas | Mantener Trello y tomar las capturas | Diego | 0,5 |
+| Todas | Documentar dailies, Review y retro en el README | Sugey y Diego | 1 |
+| **Total** | | | **8,75** |
+
+Las tareas están como checklist dentro de cada tarjeta del tablero.
 
 ### Daily Standups
 [pendiente]
