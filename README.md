@@ -390,7 +390,60 @@ Las tareas están como checklist dentro de cada tarjeta del tablero.
 **Uso para el Sprint 2:** con una velocidad de 18 puntos, el Sprint 2 se planifica con 15 puntos, para no comprometer más de lo que el equipo ya demostró que puede terminar.
 
 ## 7. Refinamiento y Sprint 2
-[pendiente]
+### Solicitud de cambio recibida
+> «Muchachos, se me olvidaba: cuando una moto quede lista, quiero ver el número de celular del cliente en pantalla para llamarlo de una vez.»
+> — Don Hernán (cliente simulado por Diego León)
+
+Recibida el 16-dic-2026 por Google Meet, al terminar la demo de la Sprint Review, con el Sprint 1 ya cerrado.
+
+### Análisis
+- **Tipo:** historia nueva (HU-12). Toca el cambio de estado a «Lista» de HU-05, que ya está aceptada.
+- **Esfuerzo:** 2 puntos. Solo muestra un mensaje con datos que ya existen en `datos.json`.
+- **Valor:** alto. Laura deja de buscar el número del cliente cuando la moto está lista.
+- **Decisión de la PO:** prioridad **Alta**. Entra de primera en el Sprint 2, porque el Sprint 1 ya estaba cerrado y no se cambia un sprint en curso.
+
+### Historia nueva
+#### HU-12 — Mostrar celular del cliente cuando la moto queda Lista · E2 · Prioridad Alta · 2 pts · Sprint 2
+**Como** recepcionista (Laura) **quiero** ver en pantalla el celular del cliente cuando una moto pasa a «Lista» **para** llamarlo de una vez.
+
+Criterios de aceptación:
+1. Dado que cambio una orden a «Lista», entonces veo «Moto ABC12D lista. Llame a [nombre del cliente] al [celular]».
+2. El mensaje solo aparece en el cambio a «Lista», no en los demás estados.
+3. Los datos del cliente se leen de `datos.json` (**no se pierde información**) y **funciona sin internet**.
+4. **Mensajes claros.**
+
+### Backlog repriorizado
+| Orden | ID | Historia | Épica | Prioridad | Puntos | Sprint |
+|---|---|---|---|---|---|---|
+| 1 | HU-01 | Registrar cliente | E1 | Alta | 2 | 1 ✅ |
+| 2 | HU-02 | Registrar moto con placa válida | E1 | Alta | 5 | 1 ✅ |
+| 3 | HU-03 | Abrir orden y asignar mecánico | E2 | Alta | 5 | 1 ✅ |
+| 4 | HU-04 | Consultar estado por placa | E3 | Alta | 3 | 1 ✅ |
+| 5 | HU-05 | Cambiar estado de la orden | E2 | Alta | 3 | 1 ✅ |
+| 6 | HU-12 | Mostrar celular al quedar Lista *(cambio)* | E2 | Alta | 2 | 2 |
+| 7 | HU-10 | Permisos por rol | E5 | Media | 5 | 2 |
+| 8 | HU-06 | Registrar repuestos | E4 | Media | 5 | 2 |
+| 9 | HU-07 | Calcular total de la orden | E4 | Media | 3 | 2 |
+| 10 | HU-08 | Historial por placa | E3 | Media | 5 | 3 |
+| 11 | HU-09 | Reporte del día | E5 | Media | 5 | 3 |
+| 12 | HU-11 | Motos atrasadas | E5 | Media | 3 | 3 |
+
+### Sprint 2 (solo planificado, no se desarrolla)
+**Objetivo:** Que Laura pueda llamar al cliente en cuanto su moto quede lista, que cada persona solo haga lo que le corresponde y que Don Hernán sepa cuánto cobrar por cada orden.
+
+| ID | Historia | Prioridad | Puntos |
+|---|---|---|---|
+| HU-12 | Mostrar celular al quedar Lista | Alta | 2 |
+| HU-10 | Permisos por rol | Media | 5 |
+| HU-06 | Registrar repuestos | Media | 5 |
+| HU-07 | Calcular total de la orden | Media | 3 |
+| **Total** | | | **15** |
+
+**Por qué 15 puntos:** la velocidad del Sprint 1 fue 18 puntos. Se comprometen 15 para dejar margen, porque HU-10 cambia cómo entra cada usuario al programa.
+
+**Por qué este orden:** HU-12 es lo que pidió Don Hernán y es pequeña. HU-10 completa el criterio de HU-05 que quedó pendiente (cada mecánico solo cambia sus motos). HU-06 va antes de HU-07, porque el total necesita los repuestos.
+
+**Sprint 3 (futuro):** HU-08, HU-09 y HU-11.
 
 ## 8. Evidencias
 
