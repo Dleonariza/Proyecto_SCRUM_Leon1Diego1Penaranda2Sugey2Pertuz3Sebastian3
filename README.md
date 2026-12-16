@@ -281,7 +281,7 @@ Criterios de aceptación:
 **Acuerdos:**
 - Una historia pasa a «Hecho» solo si cumple la Definición de Hecho y la PO la acepta en la Review.
 - Sebastián hace un commit por historia; Sugey y Diego suben sus propios archivos.
-- Los Daily Standups se hacen por WhatsApp: qué hice, qué haré y qué me bloquea.
+- Los Daily Standups se hacen por Meet: qué hice, qué haré y qué me bloquea.
 - Si a mitad del sprint HU-05 no alcanza, se informa en el Daily y se pasa al Sprint 2.
 
 ### Sprint Backlog
@@ -322,7 +322,7 @@ Las tareas están como checklist dentro de cada tarjeta del tablero.
 | Diego León (SM) | Facilitó el Planning y el Daily 1, mantuvo el tablero, tomó la captura 1 y probó a mano HU-01 a HU-03. | Probar HU-04 y HU-05, captura 2, Daily 3, Review y Retro. | Enlace de invitación de Trello en el README y tablero privado; se cambió por el enlace público. |
 | Sebastián Pertuz (Dev) | Terminó HU-01, HU-02 y HU-03. | Programar HU-04 y HU-05 y correr todas las pruebas. | Imports distintos a la carpeta Modules/; se corrigieron. |
 
-#### Daily 3 — 16-dic-2026, (hora) (WhatsApp)
+#### Daily 3 — 16-dic-2026, (17:00) (Meet)
 | Integrante | Hizo | Hará | Impedimentos |
 |---|---|---|---|
 | Sugey Peñaranda (PO) | Ajustó los criterios de HU-01 y HU-03 y avanzó el README. | Aceptar o rechazar HU-01 a HU-05 en la Review y hacer el refinamiento. | Ninguno. |
