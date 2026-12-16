@@ -330,7 +330,23 @@ Las tareas están como checklist dentro de cada tarjeta del tablero.
 | Sebastián Pertuz (Dev) | Terminó HU-04 y HU-05 y corrió todas las pruebas. | Hacer la demo en la Review. | Ninguno. |
 
 ### Sprint Review
-[pendiente]
+**Fecha:** 16-dic-2026, (hora) · **Demo:** Sebastián Pertuz (Dev) · **Decide:** Sugey Peñaranda (PO) · **Cliente simulado:** Diego León (Don Hernán) · **Facilita:** Diego León (SM)
+
+**Cómo fue la demo:** Sebastián ejecutó `python main.py` y mostró cada historia en orden, con casos buenos y de error: cédula repetida, placa mal escrita (`AB123`), placa en minúsculas (`abc12d`), placa duplicada, salto de estado no permitido y placa inexistente. Al final cerró y volvió a abrir el programa para mostrar que los datos seguían en `datos.json`.
+
+| Historia | Criterios cumplidos | Decisión del PO | Observación |
+|---|---|---|---|
+| HU-01 Registrar cliente | 7/7 | ✅ Aceptada | Además exige cédula de 5 a 10 dígitos y celular de 10 dígitos que empiece por 3. |
+| HU-02 Registrar moto | 8/8 | ✅ Aceptada | La placa en minúsculas se guarda en mayúsculas. |
+| HU-03 Abrir orden | 7/7 | ✅ Aceptada | Si la moto ya tiene orden abierta, avisa y no deja abrir otra. |
+| HU-04 Consultar estado | 6/6 | ✅ Aceptada | Muestra los dos mensajes de «no encontrada» y «sin orden». |
+| HU-05 Cambiar estado | 5/5 | ✅ Aceptada | El criterio 6 (cada mecánico solo cambia sus motos) se pasó a HU-10, Sprint 2. |
+
+**Resultado:** 5 de 5 historias aceptadas, 18 de 18 puntos.
+
+**Comentario del cliente (Don Hernán):** «Esto sí me sirve. Laura ya puede registrar al cliente con su moto y decirle en qué va sin ir a preguntarle al mecánico. Con esto dejo el cuaderno.»
+
+**Solicitud de cambio (al terminar la demo):** «Muchachos, se me olvidaba: cuando una moto quede lista, quiero ver el número de celular del cliente en pantalla para llamarlo de una vez.» La PO la anota para el refinamiento como HU-12.
 
 ### Retrospectiva
 [pendiente]
