@@ -1,7 +1,7 @@
 from datetime import datetime
 
-from registros import buscar_cliente, buscar_moto
-from validaciones import MENSAJE_PLACA, normalizar_placa, placa_valida, texto_no_vacio
+from Modules.registros import buscar_cliente, buscar_moto
+from Modules.validaciones import MENSAJE_PLACA, normalizar_placa, placa_valida, texto_no_vacio
 
 ESTADOS = ["Recibida", "Diagnóstico", "Reparación", "Lista", "Entregada"]
 

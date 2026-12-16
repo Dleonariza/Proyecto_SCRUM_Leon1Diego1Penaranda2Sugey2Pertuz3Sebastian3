@@ -1,4 +1,4 @@
-from validaciones import (
+from Modules.validaciones import (
     MENSAJE_PLACA,
     celular_valido,
     cedula_valida,
