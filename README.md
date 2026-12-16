@@ -308,7 +308,26 @@ Criterios de aceptación:
 Las tareas están como checklist dentro de cada tarjeta del tablero.
 
 ### Daily Standups
-[pendiente]
+
+#### Daily 1 — 15-dic-2026, (19:00) (Meet)
+| Integrante | Hizo | Hará | Impedimentos |
+|---|---|---|---|
+| Sugey Peñaranda (PO) | Escribió la visión, las funcionalidades y el backlog priorizado (HU-01 a HU-11). | Subir datos.json con los 3 mecánicos y las pruebas de cédula, celular y placa. | La prioridad de HU-11 no coincidía en el backlog; quedó en Media. |
+| Diego León (SM) | Creó el tablero en Trello con el backlog y los checklists, y facilitó el Sprint Planning. | Invitar al equipo, poner el tablero público, captura 1 y plan de pruebas. | Tablero privado y equipo sin invitar. |
+| Sebastián Pertuz (Dev) | Creó el repo, la estructura, main.py con el menú, almacen.py y la validación de placa. | Terminar HU-01, HU-02 y HU-03. | Ninguno. |
+
+#### Daily 2 — 16-dic-2026, (08:00) (Meet)
+| Integrante | Hizo | Hará | Impedimentos |
+|---|---|---|---|
+| Diego León (SM) | Facilitó el Planning y el Daily 1, mantuvo el tablero, tomó la captura 1 y probó a mano HU-01 a HU-03. | Probar HU-04 y HU-05, captura 2, Daily 3, Review y Retro. | Enlace de invitación de Trello en el README y tablero privado; se cambió por el enlace público. |
+| Sebastián Pertuz (Dev) | Terminó HU-01, HU-02 y HU-03. | Programar HU-04 y HU-05 y correr todas las pruebas. | Imports distintos a la carpeta Modules/; se corrigieron. |
+
+#### Daily 3 — 16-dic-2026, (hora) (WhatsApp)
+| Integrante | Hizo | Hará | Impedimentos |
+|---|---|---|---|
+| Sugey Peñaranda (PO) | Ajustó los criterios de HU-01 y HU-03 y avanzó el README. | Aceptar o rechazar HU-01 a HU-05 en la Review y hacer el refinamiento. | Ninguno. |
+| Diego León (SM) | Probó a mano HU-04 y HU-05, tomó la captura 2 y revisó el tablero. | Facilitar la Review y la Retro, enviar la solicitud de cambio y tomar la captura 3. | Historias movidas a Hecho antes de la aceptación de la PO; se devolvieron a En progreso. |
+| Sebastián Pertuz (Dev) | Terminó HU-04 y HU-05 y corrió todas las pruebas. | Hacer la demo en la Review. | Ninguno. |
 
 ### Sprint Review
 [pendiente]
