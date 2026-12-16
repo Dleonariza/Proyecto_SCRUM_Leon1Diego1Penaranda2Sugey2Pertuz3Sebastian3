@@ -79,3 +79,216 @@ Los datos se guardan automáticamente en `datos.json` (se crea al primer uso).
 ### Alcance
 
 No incluye interfaz gráfica, bases de datos, frameworks, lenguajes distintos a Python ni escalamiento de SCRUM. Solo se construye el Sprint 1; el Sprint 2 queda planificado.
+
+### Funcionalidades identificadas en la entrevista
+
+| ID | Funcionalidad | Fuente (entrevista) |
+|---|---|---|
+| F1 | Registrar clientes (nombre, cédula, celular) | «Del cliente: nombre, cédula y celular» |
+| F2 | Registrar motos (placa, marca, modelo, kilometraje) con placa validada y sin duplicados | «De la moto: placa, marca, modelo y el kilometraje» / «que no me dejen registrar dos veces la misma placa» |
+| F3 | Abrir orden de servicio con la falla y asignarla a un mecánico | «Tengo tres mecánicos. Cada moto se le asigna a uno» |
+| F4 | Controlar el estado: Recibida → Diagnóstico → Reparación → Lista → Entregada | «Necesito saber en qué estado va cada moto» |
+| F5 | Consultar el estado de una moto por placa | «Laura debería poder buscar por la placa» |
+| F6 | Registrar repuestos (cantidad y precio) y calcular el total con mano de obra | «El sistema debería sacar el total» |
+| F7 | Ver el historial de una moto por placa | «Quiero ver todas las veces que ha venido y qué se le hizo» |
+| F8 | Reporte diario: motos que entraron, entregadas y total facturado | «Cuántas motos entraron, cuántas se entregaron y cuánto se facturó» |
+| F9 | Reporte de motos con más de 3 días sin estar listas | «Qué motos llevan más de tres días en el taller sin estar listas» |
+| F10 | Permisos por rol: Laura registra, mecánicos cambian el estado de sus motos, Don Hernán ve plata y reportes | «Todos pueden hacer todo? No…» |
+| F11 | Funcionar sin internet y guardar en archivo (JSON) | «Tiene que funcionar sin conexión, y si se cierra el programa no se puede perder la información» |
+| F12 | Mensajes claros para personas poco técnicas | «Mis mecánicos no saben mucho de computadores, así que los mensajes deben ser claros» |
+
+**Supuesto:** la entrevista no da los nombres de los mecánicos; en el sistema se registran como «Mecánico 1», «Mecánico 2» y «Mecánico 3».
+
+## 5. Product Backlog
+
+### Épicas
+
+| Épica | Nombre | Objetivo |
+|---|---|---|
+| E1 | Recepción de motos | Registrar clientes y motos con datos válidos |
+| E2 | Órdenes de servicio | Abrir órdenes, asignarlas a mecánicos y controlar su estado |
+| E3 | Consulta y seguimiento | Buscar por placa el estado actual y el historial |
+| E4 | Cobro | Repuestos, mano de obra y total |
+| E5 | Reportes y control | Cierre del día, motos atrasadas y permisos por rol |
+
+### Backlog priorizado
+
+| Orden | ID | Historia | Épica | Prioridad | Puntos | Sprint |
+|---|---|---|---|---|---|---|
+| 1 | HU-01 | Registrar cliente | E1 | Alta | 2 | 1 |
+| 2 | HU-02 | Registrar moto con placa válida | E1 | Alta | 5 | 1 |
+| 3 | HU-03 | Abrir orden y asignar mecánico | E2 | Alta | 5 | 1 |
+| 4 | HU-04 | Consultar estado por placa | E3 | Alta | 3 | 1 |
+| 5 | HU-05 | Cambiar estado de la orden | E2 | Alta | 3 | 1 |
+| 6 | HU-10 | Permisos por rol | E5 | Media | 5 | 2 |
+| 7 | HU-06 | Registrar repuestos | E4 | Media | 5 | 2 |
+| 8 | HU-07 | Calcular total | E4 | Media | 3 | 2 |
+| 9 | HU-08 | Historial por placa | E3 | Media | 5 | 3 |
+| 10 | HU-09 | Reporte del día | E5 | Media | 5 | 3 |
+| 11 | HU-11 | Motos atrasadas | E5 | Media | 3 | 3 |
+
+Estimación en puntos con escala Fibonacci (1, 2, 3, 5, 8) por planning poker entre los tres integrantes.
+
+### Historias de usuario
+
+#### HU-01 — Registrar cliente · E1 · Prioridad Alta · 2 pts
+**Como** recepcionista (Laura) **quiero** registrar un cliente con su nombre, cédula y celular **para** dejar de anotarlo en el cuaderno.
+
+Criterios de aceptación:
+1. Dado que ingreso nombre, cédula y celular válidos, cuando confirmo, entonces el cliente queda guardado y veo «Cliente registrado correctamente».
+2. Dado que dejo un campo vacío, cuando intento guardar, entonces veo un mensaje claro («El nombre no puede estar vacío») y no se guarda.
+3. Dado que la cédula ya existe, entonces el sistema avisa «Ya existe un cliente con esa cédula» y no la duplica.
+4. La cédula y el celular solo aceptan números; si no, mensaje claro.
+5. **No se pierde información:** el cliente se guarda en `datos.json` en el momento y sigue ahí al cerrar y abrir el programa.
+6. **Funciona sin internet** (no usa ninguna conexión).
+7. **Mensajes claros** y en español sencillo.
+
+#### HU-02 — Registrar moto con placa válida · E1 · Prioridad Alta · 5 pts
+**Como** recepcionista **quiero** registrar una moto (placa, marca, modelo y kilometraje) asociada a un cliente **para** saber de quién es cada moto y no repetirla.
+
+Criterios de aceptación:
+1. Dado un cliente existente, cuando registro placa, marca, modelo y kilometraje válidos, entonces la moto queda asociada a ese cliente.
+2. **Validar la placa:** formato de 3 letras, 2 números y 1 letra (ej. `ABC12D`). Si escribo `abc12d` la acepta y la guarda en mayúsculas.
+3. Si la placa es incorrecta (ej. `AB123`, `ABCD12`), muestra «La placa debe tener 3 letras, 2 números y 1 letra, por ejemplo ABC12D» y no guarda.
+4. **No se permite repetir placa:** si ya existe, mensaje «Esa placa ya está registrada».
+5. El kilometraje debe ser un número entero mayor o igual a 0.
+6. Si el cliente no existe, el sistema lo indica y ofrece registrarlo primero.
+7. **No se pierde información** (se guarda en `datos.json`) y **funciona sin internet**.
+8. **Mensajes claros.**
+
+#### HU-03 — Abrir orden de servicio y asignar mecánico · E2 · Prioridad Alta · 5 pts
+**Como** recepcionista **quiero** abrir una orden de servicio para una moto, con la falla que reporta el cliente, y asignarla a uno de los 3 mecánicos **para** saber qué mecánico tiene cada moto.
+
+Criterios de aceptación:
+1. Dada una moto registrada (buscada por placa), cuando abro la orden con la descripción de la falla y elijo un mecánico de la lista, entonces la orden queda creada con estado **Recibida** y la fecha de ingreso de hoy.
+2. La falla no puede quedar vacía (mensaje claro).
+3. Solo puedo elegir entre los 3 mecánicos registrados (lista numerada).
+4. Si la placa no existe, mensaje «No hay una moto con esa placa. Regístrela primero».
+5. Si la moto ya tiene una orden abierta (no entregada), el sistema avisa antes de abrir otra.
+6. **No se pierde información** (JSON) y **funciona sin internet**.
+7. **Mensajes claros.**
+
+#### HU-04 — Consultar estado por placa · E3 · Prioridad Alta · 3 pts
+**Como** recepcionista **quiero** buscar una moto por su placa y ver el estado de su orden **para** contestarle al cliente «¿ya está mi moto?» sin molestar al mecánico.
+
+Criterios de aceptación:
+1. Dada una placa con orden activa, cuando la busco, entonces veo placa, cliente, estado actual, mecánico asignado y fecha de ingreso.
+2. Si la placa no existe, mensaje «No se encontró ninguna moto con esa placa».
+3. Si la moto existe pero no tiene orden abierta, mensaje «Esta moto no tiene una orden en el taller».
+4. La búsqueda acepta minúsculas y mayúsculas, y valida el formato con mensaje claro.
+5. **Funciona sin internet** y lee los datos desde `datos.json` (**no se pierde información**).
+6. **Mensajes claros.**
+
+#### HU-05 — Cambiar estado de una orden · E2 · Prioridad Alta · 3 pts
+**Como** mecánico **quiero** cambiar el estado de una moto (Diagnóstico, Reparación, Lista, Entregada) **para** que el taller sepa en qué va cada moto.
+
+Criterios de aceptación:
+1. El estado solo avanza en orden: Recibida → Diagnóstico → Reparación → Lista → Entregada.
+2. Si intento saltarme un estado, mensaje «No se puede pasar de X a Y. El siguiente estado es Z».
+3. Se registra la fecha y hora de cada cambio.
+4. El cambio queda guardado en `datos.json` (**no se pierde información**) y **funciona sin internet**.
+5. **Mensajes claros** al terminar («La moto ABC12D ahora está en Reparación»).
+6. La restricción de que cada mecánico solo cambie sus motos se implementa con los permisos por rol (HU-10, Sprint 2).
+
+#### HU-06 — Registrar repuestos de una orden · E4 · Prioridad Media · 5 pts
+**Como** dueño (Don Hernán) **quiero** agregar a cada orden los repuestos usados con cantidad y precio **para** cobrarle al cliente lo correcto.
+
+Criterios de aceptación:
+1. La cantidad es un entero mayor que 0 y el precio es mayor que 0.
+2. Se pueden agregar varios repuestos por orden.
+3. Se guarda en `datos.json` (**no se pierde información**).
+4. **Mensajes claros.**
+5. **Funciona sin internet.**
+
+#### HU-07 — Calcular total de la orden · E4 · Prioridad Media · 3 pts
+**Como** dueño **quiero** registrar la mano de obra y ver el total (mano de obra + repuestos) **para** saber cuánto cobrar.
+
+Criterios de aceptación:
+1. Total = mano de obra + suma de (cantidad × precio) de los repuestos.
+2. El total se muestra desglosado.
+3. Se guarda al cerrar la orden (**no se pierde información**).
+4. **Mensajes claros.**
+5. **Funciona sin internet.**
+
+#### HU-08 — Ver historial de una moto por placa · E3 · Prioridad Media · 5 pts
+**Como** dueño **quiero** ver todas las visitas de una placa y lo que se le hizo **para** saber, por ejemplo, cuándo fue el último cambio de aceite.
+
+Criterios de aceptación:
+1. Muestra la lista cronológica de órdenes (fecha, falla, estado final, repuestos).
+2. Placa sin historial: mensaje claro.
+3. Los datos se leen desde `datos.json` (**no se pierde información**).
+4. **Funciona sin internet.**
+
+#### HU-09 — Reporte del día · E5 · Prioridad Media · 5 pts
+**Como** dueño **quiero** ver cuántas motos entraron, cuántas se entregaron y cuánto se facturó hoy **para** cerrar el día.
+
+Criterios de aceptación:
+1. Muestra las tres cifras correctas para la fecha elegida.
+2. Si no hay datos, mensaje claro.
+3. Solo el dueño puede verlo (HU-10).
+4. **Funciona sin internet.**
+
+#### HU-10 — Permisos por rol · E5 · Prioridad Media · 5 pts
+**Como** dueño **quiero** que cada persona solo haga lo que le corresponde (Laura registra; mecánicos solo cambian el estado de sus motos; yo veo plata y reportes) **para** proteger la información.
+
+Criterios de aceptación:
+1. Al iniciar el programa se elige el rol (y el mecánico). Don Hernán no pidió contraseñas, así que no se usan.
+2. Un mecánico no puede cambiar el estado de una moto que no es suya (mensaje claro).
+3. Solo el dueño ve totales y reportes; Laura no ve reportes.
+4. **Funciona sin internet.**
+
+#### HU-11 — Reporte de motos atrasadas · E5 · Prioridad Media · 3 pts
+**Como** dueño **quiero** ver qué motos llevan más de 3 días en el taller sin estar listas **para** actuar sobre las atrasadas.
+
+Criterios de aceptación:
+1. Lista las órdenes con más de 3 días y estado distinto a Lista o Entregada.
+2. Muestra placa, mecánico y días en el taller.
+3. Si no hay motos atrasadas, mensaje claro.
+4. **Funciona sin internet.**
+
+### Definición de Hecho (Definition of Done)
+
+- El código corre con `python main.py` sin errores.
+- Cumple todos los criterios de aceptación de la historia.
+- Guarda en `datos.json` y la información sigue ahí al reabrir el programa.
+- Mensajes claros en español.
+- Probado a mano según `PLAN_DE_PRUEBAS.md`.
+- Commit subido a `main` y tarjeta movida a «Hecho».
+
+## 6. Sprint 1
+
+### Sprint Planning
+[pendiente]
+
+### Sprint Backlog
+[pendiente]
+
+### Daily Standups
+[pendiente]
+
+### Sprint Review
+[pendiente]
+
+### Retrospectiva
+[pendiente]
+
+### Métricas
+[pendiente]
+
+## 7. Refinamiento y Sprint 2
+[pendiente]
+
+## 8. Evidencias
+
+### Tablero Kanban
+![Tablero al inicio del Sprint 1](evidencias/tablero_inicio.png)
+![Tablero a la mitad del Sprint 1](evidencias/tablero_mitad.png)
+![Tablero al final del Sprint 1](evidencias/tablero_final.png)
+
+### Daily Standups
+![Daily 1](evidencias/daily_1.png)
+![Daily 2](evidencias/daily_2.png)
+![Daily 3](evidencias/daily_3.png)
+
+## 9. Transcripción del video
+[pendiente]
