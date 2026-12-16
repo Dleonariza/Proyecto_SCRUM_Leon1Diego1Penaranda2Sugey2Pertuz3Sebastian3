@@ -369,7 +369,25 @@ Las tareas están como checklist dentro de cada tarjeta del tablero.
 | Revisar los criterios de cada historia con el Dev antes de comprometerla. | Sugey (PO) | Planning del Sprint 2 | Cero diferencias entre criterios y código en la Review del Sprint 2. |
 
 ### Métricas
-[pendiente]
+
+### Métricas del Sprint 1
+| Métrica | Valor |
+|---|---|
+| Puntos comprometidos | 18 |
+| Puntos completados (aceptados por la PO) | 18 |
+| **Velocidad** | 18 puntos |
+| **Tasa de terminado** | 18 ÷ 18 × 100 = 100 % |
+| Historias comprometidas / aceptadas | 5 / 5 |
+| Historias rechazadas | 0 |
+| Horas planificadas en el Sprint Backlog | 8,75 h |
+| Daily Standups realizados | 3 |
+| Impedimentos registrados / resueltos | 6 / 6 |
+
+**Cómo se calcula:**
+- **Velocidad:** suma de los puntos de las historias aceptadas en la Review (2 + 5 + 5 + 3 + 3 = 18).
+- **Tasa de terminado:** puntos completados ÷ puntos comprometidos × 100.
+
+**Uso para el Sprint 2:** con una velocidad de 18 puntos, el Sprint 2 se planifica con 15 puntos, para no comprometer más de lo que el equipo ya demostró que puede terminar.
 
 ## 7. Refinamiento y Sprint 2
 [pendiente]
