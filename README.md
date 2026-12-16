@@ -448,14 +448,14 @@ Criterios de aceptación:
 ## 8. Evidencias
 
 ### Tablero Kanban
-![Tablero al inicio del Sprint 1](evidencias/tablero_inicio.png)
-![Tablero a la mitad del Sprint 1](evidencias/tablero_mitad.png)
-![Tablero al final del Sprint 1](evidencias/tablero_final.png)
+![Tablero al inicio del Sprint 1](evidencias/Trello%20inicial.png)
+![Tablero a la mitad del Sprint 1](evidencias/Tablero%20mitad%20de%20sprint%201.png)
+![Tablero al final del Sprint 1](evidencias/Tablero_trello_final.png)
 
 ### Daily Standups
-![Daily 1](evidencias/daily_1.png)
-![Daily 2](evidencias/daily_2.png)
-![Daily 3](evidencias/daily_3.png)
+![Daily 1](evidencias/Definicion%20de%20roles%20y%20entrevista%20con%20el%20cliente.png)
+![Daily 2](evidencias/Daily%202%20-%20validaciones%20y%20continuacion%20de%20registrar%20cliente.png)
+![Daily 3](evidencias/daily3.png)
 
 ## 9. Transcripción del video
 [pendiente]
