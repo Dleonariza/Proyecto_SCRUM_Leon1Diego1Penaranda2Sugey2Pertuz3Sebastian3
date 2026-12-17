@@ -331,7 +331,7 @@ Las tareas están como checklist dentro de cada tarjeta del tablero.
 | Sebastián Pertuz (Dev) | Subió registros (HU-01 y HU-02) y órdenes (HU-03, HU-04 y HU-05). | Terminar el menú de main.py y hacer la demo en la Review. | main.py no arrancaba (ModuleNotFoundError: No module named 'registros') por los imports dentro de Modules/; Diego los corrigió a las 16:45. |
 
 ### Sprint Review
-**Fecha:** 16-dic-2026, (17:17) · **Demo:** Sebastián Pertuz (Dev) · **Decide:** Sugey Peñaranda (PO) · **Cliente simulado:** Diego León (Don Hernán) · **Facilita:** Diego León (SM)
+**Fecha:** 16-dic-2026, 17:17 · **Demo:** Sebastián Pertuz (Dev) · **Decide:** Sugey Peñaranda (PO) · **Cliente simulado:** Diego León (Don Hernán) · **Facilita:** Diego León (SM)
 
 **Cómo fue la demo:** Sebastián ejecutó `python main.py` y mostró cada historia en orden, con casos buenos y de error: cédula repetida, placa mal escrita (`AB123`), placa en minúsculas (`abc12d`), placa duplicada, salto de estado no permitido y placa inexistente. Al final cerró y volvió a abrir el programa para mostrar que los datos seguían en `datos.json`.
 
@@ -350,7 +350,7 @@ Las tareas están como checklist dentro de cada tarjeta del tablero.
 **Solicitud de cambio (al terminar la demo):** «Muchachos, se me olvidaba: cuando una moto quede lista, quiero ver el número de celular del cliente en pantalla para llamarlo de una vez.» La PO la anota para el refinamiento como HU-12.
 
 ### Retrospectiva
-**Fecha:** 16-dic-2026, (17:24) · **Facilita:** Diego León (SM) · **Participan:** Sugey Peñaranda (PO), Diego León (SM), Sebastián Pertuz (Dev) · **Técnica:** Continuar / Comenzar / Dejar de hacer
+**Fecha:** 16-dic-2026, 17:24 · **Facilita:** Diego León (SM) · **Participan:** Sugey Peñaranda (PO), Diego León (SM), Sebastián Pertuz (Dev) · **Técnica:** Continuar / Comenzar / Dejar de hacer
 
 | Continuar | Comenzar | Dejar de hacer |
 |---|---|---|
