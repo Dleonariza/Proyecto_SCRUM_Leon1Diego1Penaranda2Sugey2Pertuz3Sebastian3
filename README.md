@@ -258,7 +258,7 @@ Criterios de aceptación:
 ## 6. Sprint 1
 
 ### Sprint Planning
-**Fecha:** 15-dic-2026, 9:30 p. m. · **Facilita:** Diego León (SM) · **Participan:** Sugey Peñaranda (PO), Diego León (SM), Sebastián Pertuz (Dev)
+**Fecha:** 15-dic-2026, 21:12 · **Facilita:** Diego León (SM) · **Participan:** Sugey Peñaranda (PO), Diego León (SM), Sebastián Pertuz (Dev)
 
 **Objetivo del Sprint:** Que Laura pueda dejar el cuaderno: registrar un cliente con su moto, abrir una orden asignada a un mecánico, cambiar el estado y consultar por placa en qué va la moto, guardando todo en un archivo JSON, sin internet y con mensajes claros.
 
@@ -309,25 +309,26 @@ Las tareas están como checklist dentro de cada tarjeta del tablero.
 
 ### Daily Standups
 
-#### Daily 1 — 15-dic-2026, 21:12 Meet
+#### Daily 1 — 15-dic-2026, 21:12 (Google Meet)
 | Integrante | Hizo | Hará | Impedimentos |
 |---|---|---|---|
-| Sugey Peñaranda (PO) | Escribió la visión, las funcionalidades y el backlog priorizado (HU-01 a HU-11). | Subir datos.json con los 3 mecánicos y las pruebas de cédula, celular y placa. | La prioridad de HU-11 no coincidía en el backlog; quedó en Media. |
-| Diego León (SM) | Creó el tablero en Trello con el backlog y los checklists, y facilitó el Sprint Planning. | Invitar al equipo, poner el tablero público, captura 1 y plan de pruebas. | Tablero privado y equipo sin invitar. |
-| Sebastián Pertuz (Dev) | Creó el repo, la estructura, main.py con el menú, almacen.py y la validación de placa. | Terminar HU-01, HU-02 y HU-03. | Ninguno. |
+| Sugey Peñaranda (PO) | Escribió la visión, los objetivos, el alcance y el backlog priorizado (HU-01 a HU-11). | Subir la visión al README y revisar los criterios de las historias del Sprint 1. | La prioridad de HU-11 no coincidía en el backlog; quedó en Media. |
+| Diego León (SM) | Creó el repositorio, agregó al README los integrantes y los enlaces, armó el tablero de Trello con el backlog y los checklists, y facilitó el Sprint Planning. | Invitar al equipo al tablero, hacerlo público, tomar la captura 1 y preparar el plan de pruebas. | Tablero privado y equipo sin invitar. |
+| Sebastián Pertuz (Dev) | Revisó las historias y las tareas del Sprint 1 que le tocan y clonó el repositorio. | Crear la estructura base con main.py, almacenamiento.py para guardar y leer datos.json, y la validación de placa. | Ninguno. |
 
-#### Daily 2 — 16-dic-2026, 09:14 Meet
+#### Daily 2 — 16-dic-2026, 09:14 (Google Meet)
 | Integrante | Hizo | Hará | Impedimentos |
 |---|---|---|---|
-| Diego León (SM) | Facilitó el Planning y el Daily 1, mantuvo el tablero, tomó la captura 1 y probó a mano HU-01 a HU-03. | Probar HU-04 y HU-05, captura 2, Daily 3, Review y Retro. | Enlace de invitación de Trello en el README y tablero privado; se cambió por el enlace público. |
-| Sebastián Pertuz (Dev) | Terminó HU-01, HU-02 y HU-03. | Programar HU-04 y HU-05 y correr todas las pruebas. | Imports distintos a la carpeta Modules/; se corrigieron. |
+| Sugey Peñaranda (PO) | Subió al README la visión, los objetivos y el alcance. | Ajustar los criterios de HU-01 y HU-03 y documentar el Planning y el backlog en el README. | Dos criterios no coincidían con lo que se iba a programar (rango de la cédula en HU-01 y segunda orden abierta en HU-03); se ajustan en las historias. |
+| Diego León (SM) | Facilitó el Planning y el Daily 1, tomó la captura 1 y movió validaciones.py a la carpeta Modules/. | Cambiar el enlace de Trello del README, probar a mano HU-01 a HU-03 cuando estén y tomar la captura 2. | El README tenía un enlace de invitación de Trello; se cambió por el enlace del tablero y se dejó público. |
+| Sebastián Pertuz (Dev) | Creó la estructura base, main.py, almacenamiento.py y las validaciones de placa, cédula y celular. | Programar registros (HU-01 y HU-02) y órdenes (HU-03, HU-04 y HU-05). | validaciones.py quedó fuera de la carpeta Modules/; Diego la movió. |
 
-#### Daily 3 — 16-dic-2026, 16:42 Meet
+#### Daily 3 — 16-dic-2026, 16:42 (Google Meet)
 | Integrante | Hizo | Hará | Impedimentos |
 |---|---|---|---|
-| Sugey Peñaranda (PO) | Ajustó los criterios de HU-01 y HU-03 y avanzó el README. | Aceptar o rechazar HU-01 a HU-05 en la Review y hacer el refinamiento. | Ninguno. |
-| Diego León (SM) | Probó a mano HU-04 y HU-05, tomó la captura 2 y revisó el tablero. | Facilitar la Review y la Retro, enviar la solicitud de cambio y tomar la captura 3. | Historias movidas a Hecho antes de la aceptación de la PO; se devolvieron a En progreso. |
-| Sebastián Pertuz (Dev) | Terminó HU-04 y HU-05 y corrió todas las pruebas. | Hacer la demo en la Review. | Ninguno. |
+| Sugey Peñaranda (PO) | Ajustó los criterios de HU-01 y HU-03. | Documentar el Planning y el backlog en el README y aceptar o rechazar HU-01 a HU-05 en la Review. | Ninguno. |
+| Diego León (SM) | Probó a mano HU-01 a HU-03 y tomó la captura 2. | Corregir los imports, facilitar la Review y la Retro, enviar la solicitud de cambio como Don Hernán y tomar la captura 3. | Ninguno. |
+| Sebastián Pertuz (Dev) | Subió registros (HU-01 y HU-02) y órdenes (HU-03, HU-04 y HU-05). | Terminar el menú de main.py y hacer la demo en la Review. | main.py no arrancaba (ModuleNotFoundError: No module named 'registros') por los imports dentro de Modules/; Diego los corrigió a las 16:45. |
 
 ### Sprint Review
 **Fecha:** 16-dic-2026, (17:17) · **Demo:** Sebastián Pertuz (Dev) · **Decide:** Sugey Peñaranda (PO) · **Cliente simulado:** Diego León (Don Hernán) · **Facilita:** Diego León (SM)
