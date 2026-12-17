@@ -459,4 +459,91 @@ Criterios de aceptación:
 ![Daily 3](evidencias/daily3.png)
 
 ## 9. Transcripción del video
-[pendiente]
+
+### 1. Presentación () · Todos
+
+**[] Diego León (Scrum Master):** Hola, somos el equipo de MotoRápido y en este video les mostramos cómo usamos SCRUM para construir el primer incremento del sistema del taller de Don Hernán. Yo soy Diego León, el Scrum Master. Mi trabajo es facilitar las ceremonias, cuidar que el equipo siga SCRUM y ayudar a quitar los impedimentos. En este proyecto también hago el papel de Don Hernán, el cliente.
+
+**[] Sugey Peñaranda (Product Owner):** Hola, soy Sugey Peñaranda, la Product Owner. La PO representa al cliente: define la visión, escribe y prioriza el Product Backlog, y en la Sprint Review acepta o rechaza cada historia según sus criterios de aceptación.
+
+**[] Sebastián Pertuz (Desarrollador):** Hola, soy Sebastián Pertuz y soy el equipo de desarrollo. El equipo estima las historias, se compromete con el sprint y construye el incremento. Yo programé el sistema en Python, con un menú de consola y un archivo JSON donde se guarda todo.
+
+### 2. Visión y funcionalidades () · Product Owner
+
+**[] Sugey Peñaranda (Product Owner):** Don Hernán tiene un taller de motos que se llama MotoRápido. Hoy controla todo en un cuaderno: las hojas se pierden, los clientes llaman todo el día preguntando si su moto ya está y no se sabe qué mecánico tiene cada moto. Tiene tres mecánicos y una recepcionista, Laura.
+
+**[] Sugey Peñaranda (Product Owner):** De la entrevista sacamos la visión. Para el taller MotoRápido, que hoy trabaja con un cuaderno, el sistema MotoRápido es un programa de consola en Python que permite registrar clientes, motos y órdenes de servicio, consultar el estado de una moto por su placa, controlar el trabajo de cada mecánico y conocer lo facturado. A diferencia del cuaderno, guarda todo en un archivo, funciona sin internet y tiene permisos según quién lo usa.
+
+**[] Sugey Peñaranda (Product Owner):** De esa entrevista identificamos doce funcionalidades, de la F1 a la F12, que están en el README con la frase de Don Hernán de donde salió cada una. Por ejemplo: registrar clientes y motos, controlar el estado de la orden, buscar por placa, calcular el total con repuestos, ver el historial de una moto, el reporte del día, las motos atrasadas y los permisos por rol.
+
+**[] Sugey Peñaranda (Product Owner):** Don Hernán también nos puso cuatro condiciones que se cumplen en todo el sistema: que no se pierda la información, que funcione sin internet, que los mensajes sean claros porque sus mecánicos no saben mucho de computadores, y que no se pueda registrar dos veces la misma placa.
+
+### 3. Product Backlog () · Product Owner
+
+**[] Sugey Peñaranda (Product Owner):** Con eso armé el Product Backlog. Está organizado en cinco épicas: Recepción de motos, Órdenes de servicio, Consulta y seguimiento, Cobro, y Reportes y control. Dentro de ellas hay once historias, de la HU-01 a la HU-11, cada una con prioridad, puntos y criterios de aceptación.
+
+**[] Sugey Peñaranda (Product Owner):** Les leo la HU-01, registrar cliente: «Como recepcionista quiero registrar un cliente con su nombre, cédula y celular para dejar de anotarlo en el cuaderno». Tiene siete criterios. Uno: si ingreso datos válidos, el cliente se guarda y veo «Cliente registrado correctamente». Dos: si dejo un campo vacío, veo un mensaje claro y no se guarda. Tres: si la cédula ya existe, el sistema avisa y no la duplica. Cuatro: la cédula y el celular solo aceptan números. Cinco: se guarda en datos.json y sigue ahí al cerrar y abrir el programa. Seis: funciona sin internet. Siete: los mensajes son claros y en español sencillo.
+
+**[] Sugey Peñaranda (Product Owner):** La segunda es la HU-04, consultar estado por placa: «Como recepcionista quiero buscar una moto por su placa y ver el estado de su orden para contestarle al cliente si ya está su moto sin molestar al mecánico». Tiene seis criterios. Uno: si la placa tiene una orden activa, veo placa, cliente, estado, mecánico y fecha de ingreso. Dos: si la placa no existe, dice «No se encontró ninguna moto con esa placa». Tres: si la moto no tiene orden, dice «Esta moto no tiene una orden en el taller». Cuatro: acepta mayúsculas y minúsculas y valida el formato. Cinco: funciona sin internet y lee de datos.json. Seis: mensajes claros.
+
+**[] Sugey Peñaranda (Product Owner):** Priorizamos según lo que Don Hernán necesita primero para dejar el cuaderno: registrar, abrir la orden, cambiar el estado y buscar por placa. Por eso esas cinco historias son de prioridad Alta, y el cobro, el historial y los reportes son Media. Estimamos con planning poker en escala Fibonacci: la HU-01 vale 2 puntos porque es un solo registro, y la HU-02 vale 5 porque además valida la placa y no deja repetirla.
+
+### 4. Sprint Planning y Dailies () · Scrum Master
+
+**[] Diego León (Scrum Master):** Hicimos el Sprint Planning el 15 de diciembre por Google Meet. El objetivo del Sprint 1 fue que Laura pudiera dejar el cuaderno: registrar un cliente con su moto, abrir una orden asignada a un mecánico, cambiar el estado y consultar por placa en qué va la moto, guardando todo en un archivo JSON y sin internet.
+
+**[] Diego León (Scrum Master):** Comprometimos cinco historias, de la HU-01 a la HU-05, que suman dieciocho puntos. Cada historia la dividimos en tareas con responsable y horas, en el checklist de su tarjeta: Sebastián el código, Sugey las pruebas automáticas, yo el plan de pruebas, el tablero y las capturas, y la documentación entre Sugey y yo. En total son ocho horas y tres cuartos.
+
+**[] Diego León (Scrum Master):** Este es el tablero de Trello, con las listas Product Backlog, Sprint 2 planificado, Por hacer, En progreso y Hecho. Aquí está la captura del inicio, con las cinco historias en Por hacer; la de la mitad, con las historias avanzando en En progreso; y la del final, con todo en Hecho después de que la Product Owner las aceptó.
+
+**[] Diego León (Scrum Master):** Hicimos tres Daily Standups por Google Meet, cada uno con lo que hice, lo que voy a hacer y los impedimentos. Tuvimos seis impedimentos y los resolvimos todos. El tablero estaba privado y sin el equipo, así que lo invité y lo hice público. La prioridad de la HU-11 no coincidía en el backlog y quedó en Media. El README tenía un enlace de invitación de Trello y lo cambiamos por el público. Dos criterios no coincidían con el código y Sugey los ajustó. Los imports no coincidían con la carpeta Modules y Sebastián los corrigió. Y las tarjetas se movieron a Hecho antes de la Review, así que las devolvimos a En progreso.
+
+**[] Diego León (Scrum Master):** Ahora Sebastián nos muestra el incremento.
+
+### 5. Sprint Review () · Desarrollo + Product Owner
+
+**[] Sebastián Pertuz (Desarrollador):** Ejecuto el programa con python main.py. Este es el menú principal, con las opciones para registrar cliente, registrar moto, abrir orden, consultar estado y cambiar estado. Todo es de consola y solo usa la biblioteca estándar de Python.
+
+**[] Sebastián Pertuz (Desarrollador):** HU-01, registrar cliente. Escribo el nombre Carlos Ruiz, la cédula y el celular, y sale «Cliente registrado correctamente». Si dejo el nombre vacío, me dice que no puede estar vacío. Y si repito la misma cédula, me dice «Ya existe un cliente con esa cédula» y no lo duplica.
+
+**[] Sugey Peñaranda (Product Owner):** La HU-01 cumple sus siete criterios. La acepto.
+
+**[] Sebastián Pertuz (Desarrollador):** HU-02, registrar moto. Escribo la placa en minúsculas, abc12d, la marca, el modelo y el kilometraje, y la guarda en mayúsculas asociada a Carlos. Ahora el caso de error: escribo la placa mal, AB123, y el sistema dice «La placa debe tener 3 letras, 2 números y 1 letra, por ejemplo ABC12D». Y si repito ABC12D, dice «Esa placa ya está registrada».
+
+**[] Sugey Peñaranda (Product Owner):** La HU-02 cumple sus ocho criterios, incluida la validación de placa. Aceptada.
+
+**[] Sebastián Pertuz (Desarrollador):** HU-03, abrir orden. Busco la placa ABC12D, escribo la falla, «la moto no prende», y elijo el mecánico de la lista numerada. La orden queda en estado Recibida con la fecha de hoy. Si intento abrir otra orden para la misma moto, me avisa que ya tiene una orden abierta y no deja abrir otra.
+
+**[] Sugey Peñaranda (Product Owner):** La HU-03 cumple sus siete criterios. Aceptada.
+
+**[] Sebastián Pertuz (Desarrollador):** HU-04, consultar estado por placa. Busco abc12d en minúsculas y veo la placa, el cliente, el estado, el mecánico y la fecha de ingreso. Si busco una placa que no existe, dice «No se encontró ninguna moto con esa placa».
+
+**[] Sugey Peñaranda (Product Owner):** La HU-04 cumple sus seis criterios. Aceptada.
+
+**[] Sebastián Pertuz (Desarrollador):** HU-05, cambiar estado. Paso la orden de Recibida a Diagnóstico y me confirma el cambio con fecha y hora. Si intento saltar directo a Lista, dice que no se puede pasar de Diagnóstico a Lista y que el siguiente estado es Reparación.
+
+**[] Sebastián Pertuz (Desarrollador):** Ahora cierro el programa y lo vuelvo a abrir. Consulto otra vez ABC12D y la información sigue ahí. Este es el archivo datos.json, con el cliente, la moto y la orden con su historial de estados. Así se cumple que no se pierda la información.
+
+**[] Sugey Peñaranda (Product Owner):** La HU-05 cumple sus cinco criterios. El sexto, que cada mecánico solo cambie sus motos, lo pasamos a la HU-10 del Sprint 2, como dice la historia. Aceptada. En total acepto cinco de cinco historias, los dieciocho puntos del sprint.
+
+### 6. Retrospectiva () · Todos
+
+**[] Diego León (Scrum Master):** Hicimos la Retrospectiva con Continuar, Comenzar y Dejar de hacer. Yo quiero continuar con los Daily por Google Meet, porque nos mostraron los impedimentos a tiempo. Quiero comenzar a probar cada historia contra sus criterios antes de moverla en el tablero. Y debemos dejar de mover tarjetas a Hecho antes de que la Product Owner las acepte.
+
+**[] Sugey Peñaranda (Product Owner):** Yo quiero continuar usando el checklist de tareas de Trello con responsable y horas. Quiero comenzar a revisar los criterios de aceptación con Sebastián en el Planning, porque dos no coincidían con el código. Y debemos dejar de dejar el README y la documentación para el final.
+
+**[] Sebastián Pertuz (Desarrollador):** Yo quiero continuar haciendo un commit por historia, cada uno desde su cuenta, porque así se ve el avance en GitHub. Quiero comenzar a acordar los nombres de archivos y carpetas antes de programar, para no repetir el problema de los imports. Y debemos dejar de compartir enlaces de invitación del tablero en lugar del enlace público.
+
+**[] Diego León (Scrum Master):** De ahí salieron tres acciones de mejora. Yo me encargo de que ninguna tarjeta pase a Hecho sin la aceptación de la PO. Sebastián define la estructura de carpetas en el Planning del Sprint 2. Y Sugey revisa los criterios con el desarrollador antes de comprometer cada historia.
+
+**[] Diego León (Scrum Master):** En métricas: comprometimos dieciocho puntos y la PO aceptó dieciocho. La velocidad del Sprint 1 es de dieciocho puntos y la tasa de terminado es dieciocho entre dieciocho por cien, o sea el cien por ciento, con cinco de cinco historias aceptadas.
+
+### 7. Refinamiento y Sprint 2 (13:00 – 15:00) · Product Owner
+
+**[] Sugey Peñaranda (Product Owner):** Al terminar la Review, Don Hernán nos hizo una solicitud de cambio por Google Meet: cuando una moto quede lista, quiere ver el celular del cliente en pantalla para llamarlo de una vez. El Sprint 1 ya estaba cerrado, así que no la metimos en ese sprint: la llevamos al refinamiento. Ahí vimos que es una historia nueva, pequeña, de dos puntos, que toca el cambio a Lista de la HU-05 y que tiene mucho valor, porque Laura deja de buscar el número del cliente.
+
+**[] Sugey Peñaranda (Product Owner):** Así nació la HU-12: «Como recepcionista quiero ver en pantalla el celular del cliente cuando una moto pasa a Lista para llamarlo de una vez». Sus criterios: al cambiar a Lista aparece «Moto ABC12D lista. Llame a» el nombre del cliente «al» su celular; el mensaje solo sale en el cambio a Lista; los datos se leen de datos.json y funciona sin internet; y los mensajes son claros. Le di prioridad Alta y la puse sexta en el backlog, justo después de las historias del Sprint 1.
+
+**[] Sugey Peñaranda (Product Owner):** El Sprint 2 queda solo planificado, no lo desarrollamos. Tiene la HU-12, la HU-10 de permisos por rol, la HU-06 de repuestos y la HU-07 del total de la orden: quince puntos. Comprometimos menos que nuestra velocidad de dieciocho para dejar margen, porque la HU-10 cambia cómo entra cada usuario al programa. La HU-12 va primero porque la pidió Don Hernán y es pequeña, la HU-10 completa el criterio que quedó pendiente de la HU-05, y la HU-06 va antes que la HU-07 porque el total necesita los repuestos. El historial, el reporte del día y las motos atrasadas quedan para el Sprint 3.
+
+**[] Sugey Peñaranda (Product Owner):** Con esto cerramos el Sprint 1 de MotoRápido. Gracias por vernos.
