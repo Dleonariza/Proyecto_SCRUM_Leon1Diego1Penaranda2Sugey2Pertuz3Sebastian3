@@ -12,7 +12,7 @@ Sistema de consola en Python para gestionar las órdenes de servicio del taller 
 
 ## 2. Enlaces
 
-- **Video de sustentación (YouTube):** [YouTube]()
+- **Video de sustentación (YouTube):** [YouTube](https://youtu.be/FRarBl5U-Vo)
 - **Tablero Kanban (Trello):** [Trello](https://trello.com/b/pCYAy2xh/motor%C3%A1pido-sprint-1)
 
 ### Estructura del tablero
